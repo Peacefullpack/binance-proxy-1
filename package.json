@@ -1,0 +1,15 @@
+{
+  "name": "binance-proxy-liquidity",
+  "version": "1.0.0",
+  "description": "Отдельный forwarding-прокси для Binance public market data, выделенный под проект Liquidity Compare — свой собственный IP на Render, чтобы не делить лимит запросов с другими системами (например с монитором листингов).",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
