@@ -1,7 +1,7 @@
 {
-  "name": "binance-proxy-liquidity",
+  "name": "multi-exchange-proxy",
   "version": "1.0.0",
-  "description": "Отдельный forwarding-прокси для Binance public market data, выделенный под проект Liquidity Compare — свой собственный IP на Render, чтобы не делить лимит запросов с другими системами (например с монитором листингов).",
+  "description": "Единый прокси для Binance, Bybit и KuCoin — обходит гео-блокировку для запросов из Google Apps Script.",
   "main": "server.js",
   "engines": {
     "node": ">=18"
